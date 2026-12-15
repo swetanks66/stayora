@@ -5,6 +5,17 @@ MongoDB with Mongoose. It includes guest and host accounts, stay search,
 favourites, reservations, booking conflict checks, and host listing/booking
 views.
 
+## Project structure
+
+- `backend/src/models`, `backend/src/routes`, and `backend/src/middleware`
+  contain the MongoDB models and Express API.
+- `frontend/src/pages` contains route-level screens.
+- `frontend/src/components` contains reusable interface components and layout.
+- `frontend/src/services` contains the API client and session helpers.
+- `frontend/src/types` contains shared frontend TypeScript types.
+- `frontend/src/App.tsx` maps routes to pages; `frontend/src/main.tsx` mounts
+  the React application.
+
 ## Run locally
 
 1. Use Node.js 20.19+ or 22.12+ and install each app's dependencies:
